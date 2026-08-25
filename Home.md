@@ -1,4 +1,5 @@
-Welcome to the filezilla-dokumentasjon wiki! =p Here i will write about technical documentation
+### Welcome to the filezilla-dokumentasjon wiki! Here i will write about technical documentation.
+
 
 #### What is technical documentation? 
 
